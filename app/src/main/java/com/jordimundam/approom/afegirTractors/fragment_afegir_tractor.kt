@@ -9,7 +9,6 @@ import androidx.databinding.DataBindingUtil
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
 import com.jordimundam.approom.R
-import com.jordimundam.approom.afegirTractors.afegirTractorViewModel
 import com.jordimundam.approom.databinding.FragmentAfegirTractorBinding
 
 class fragment_afegir_tractor : Fragment() {
@@ -40,6 +39,12 @@ class fragment_afegir_tractor : Fragment() {
         }
         binding.buttonGoToLlistar.setOnClickListener{
             findNavController().navigate(R.id.action_afegirCotxeFragment_to_llistatCotxesFragment)
+        }
+
+        binding.buttonIrCotxes.setOnClickListener {
+            findNavController().navigate(
+                R.id.action_afegirTractor_to_afegirCotxe
+            )
         }
         return binding.root
     }

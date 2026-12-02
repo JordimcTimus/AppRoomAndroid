@@ -40,6 +40,13 @@ class fragment_afegir_cotxe : Fragment() {
         binding.buttonGoToLlistar.setOnClickListener{
             findNavController().navigate(R.id.action_afegirCotxeFragment_to_llistatCotxesFragment)
         }
+
+        binding.buttonIrTractors.setOnClickListener {
+            findNavController().navigate(
+                R.id.action_afegirCotxe_to_afegirTractor
+            )
+        }
         return binding.root
     }
+
 }

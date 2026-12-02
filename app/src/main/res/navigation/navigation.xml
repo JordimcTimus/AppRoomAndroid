@@ -5,22 +5,70 @@
     android:id="@+id/navigation"
     app:startDestination="@id/afegirCotxeFragment">
 
+    <!-- AFEGIR COTXES -->
     <fragment
         android:id="@+id/afegirCotxeFragment"
         android:name="com.jordimundam.approom.afegirCotxe.fragment_afegir_cotxe"
-        android:label="fragment_afegir_cotxe"
-        tools:layout="@layout/fragment_afegir_cotxe" >
+        android:label="Afegir cotxe"
+        tools:layout="@layout/fragment_afegir_cotxe">
+
         <action
             android:id="@+id/action_afegirCotxeFragment_to_llistatCotxesFragment"
             app:destination="@id/llistatCotxesFragment" />
+
+        <action
+            android:id="@+id/action_afegirCotxe_to_afegirTractor"
+            app:destination="@id/afegirTractorFragment" />
     </fragment>
+
+    <!-- LLISTAR COTXES -->
     <fragment
         android:id="@+id/llistatCotxesFragment"
         android:name="com.jordimundam.approom.llistatCotxes.fragment_llistat_cotxes"
-        android:label="fragment_llistat_cotxes"
-        tools:layout="@layout/fragment_llistat_cotxes" >
+        android:label="Llistar cotxes"
+        tools:layout="@layout/fragment_llistat_cotxes">
+
         <action
             android:id="@+id/action_llistatCotxesFragment_to_afegirCotxeFragment"
             app:destination="@id/afegirCotxeFragment" />
+
+        <action
+            android:id="@+id/action_llistatCotxes_to_afegirTractor"
+            app:destination="@id/afegirTractorFragment" />
     </fragment>
+
+    <!-- AFEGIR TRACTORS -->
+    <fragment
+        android:id="@+id/afegirTractorFragment"
+        android:name="com.jordimundam.approom.afegirTractors.fragment_afegir_tractor"
+        android:label="Afegir tractor"
+        tools:layout="@layout/fragment_afegir_tractor">
+
+        <action
+            android:id="@+id/action_afegirTractorFragment_to_llistatTractorsFragment"
+            app:destination="@id/llistatTractorsFragment" />
+
+        <action
+            android:id="@+id/action_afegirTractor_to_afegirCotxe"
+            app:destination="@id/afegirCotxeFragment" />
+
+
+    </fragment>
+
+    <!-- LLISTAR TRACTORS -->
+    <fragment
+        android:id="@+id/llistatTractorsFragment"
+        android:name="com.jordimundam.approom.llistatTractors.fragment_llistat_tractors"
+        android:label="Llistar tractors"
+        tools:layout="@layout/fragment_llistat_tractors">
+
+        <action
+            android:id="@+id/action_llistatTractorsFragment_to_afegirTractorFragment"
+            app:destination="@id/afegirTractorFragment" />
+
+        <action
+            android:id="@+id/action_llistatTractors_to_afegirCotxe"
+            app:destination="@id/afegirCotxeFragment" />
+    </fragment>
+
 </navigation>

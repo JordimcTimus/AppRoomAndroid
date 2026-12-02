@@ -7,7 +7,7 @@ import androidx.room.RoomDatabase
 
 
 @Database(
-    entities = [Cotxe::class],
+    entities = [Cotxe::class, Tractor::class],
     version = 1,
     exportSchema = false
 )
